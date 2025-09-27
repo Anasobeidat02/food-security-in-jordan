@@ -1,0 +1,50 @@
+
+{
+  "statistics": {
+    "agricultureTypes": [
+      { "name": "Rain-fed", "value": 85, "color": "#A67C52" },
+      { "name": "Irrigated", "value": 10, "color": "#1E3859" },
+      { "name": "Greenhouses", "value": 5, "color": "#3A7D44" }
+    ],
+    "waterConsumption": [
+      { "name": "Drip Irrigation", "value": 75 },
+      { "name": "Sprinkler", "value": 15 },
+      { "name": "Surface/Flood", "value": 10 }
+    ],
+    "cropProduction": [
+      { "year": 2018, "Tomatoes": 950, "Olives": 180, "Wheat": 60 },
+      { "year": 2019, "Tomatoes": 980, "Olives": 200, "Wheat": 55 },
+      { "year": 2020, "Tomatoes": 1020, "Olives": 190, "Wheat": 70 },
+      { "year": 2021, "Tomatoes": 1050, "Olives": 210, "Wheat": 65 },
+      { "year": 2022, "Tomatoes": 1100, "Olives": 205, "Wheat": 75 }
+    ]
+  },
+  "crops": [
+    { "id": 1, "name": "Olive", "type": "fruit", "rarity": "common", "image": "https://i.shgcdn.com/e871c4bc-5b00-4cee-a6bb-c4e2ad925258/-/format/auto/-/preview/3000x3000/-/quality/lighter/", "description": "A cornerstone of Jordanian agriculture and cuisine, olives are grown across the country, especially in the northern highlands. Jordan is among the top ten olive producers in the world." },
+    { "id": 2, "name": "Tomato", "type": "vegetable", "rarity": "common", "image": "https://www.thespruce.com/thmb/aB20XLt3ANtKUSPBZnSG2jnwWgs=/960x0/filters:no_upscale():max_bytes(150000):strip_icc()/tips-for-growing-tomatoes-in-containers-848216-06-41ce3f715bd74adc94a18d6cbae3bf7c.jpg", "description": "Jordan's most produced vegetable, grown in open fields and greenhouses, primarily in the Jordan Valley. It is a key export crop." },
+    { "id": 3, "name": "Date Palm", "type": "fruit", "rarity": "common", "image": "https://www.planetnatural.com/wp-content/uploads/2023/08/Closer-look-of-a-date-palm.jpg", "description": "Cultivated in the Jordan Valley and eastern desert areas, dates, especially the Medjool variety, are a high-value crop for export and local consumption." },
+    { "id": 4, "name": "Wheat", "type": "cereal", "rarity": "common", "image": "https://th.bing.com/th/id/R.3408782328442094dd839deb862c3e91?rik=GpBLFNOGDCciPw&pid=ImgRaw&r=0", "description": "A strategic cereal crop grown in rain-fed areas like Irbid and Madaba. Local production covers only a small fraction of the national demand." },
+    { "id": 5, "name": "Barley", "type": "cereal", "rarity": "common", "image": "https://th.bing.com/th/id/R.f808aa6ccad83c65f00b5b4832da0e09?rik=qkeCK9EgEv7vRw&pid=ImgRaw&r=0", "description": "A drought-tolerant cereal used mainly for animal feed. It plays a crucial role in supporting the country's livestock sector." },
+    { "id": 6, "name": "Cucumber", "type": "vegetable", "rarity": "common", "image": "https://tse1.mm.bing.net/th/id/OIP.c-Ms9S0OYo1xuiQNrEVuYwHaKo?rs=1&pid=ImgDetMain&o=7&rm=3", "description": "Widely grown in greenhouses, cucumbers are a staple in the local diet and a significant agricultural export." }
+  ],
+  "plants": [
+    { "id": 7, "name": "Saffron", "type": "herb", "rarity": "rare", "image": "https://fthmb.tqn.com/KuJs4GwRvHWHFi6llWwdtOdOq_A=/1500x1000/filters:fill(auto,1)/saffron-threads-5a36e476842b170037d0aa86.jpg", "description": "A high-value crop being experimentally grown in Jordan. Its low water requirement makes it a promising plant for arid regions." },
+    { "id": 8, "name": "Black Iris", "type": "flower", "rarity": "rare", "image": "https://2.bp.blogspot.com/-u74e78icPvM/VI_96T6lb0I/AAAAAAAAVOE/geDOtconooQ/s1600/Superstition.JPG", "description": "The national flower of Jordan. While not a food crop, its conservation is part of preserving Jordan's unique biodiversity." },
+    { "id": 9, "name": "Sage (Maramiyyeh)", "type": "herb", "rarity": "common", "image": "https://media.post.rvohealth.io/wp-content/uploads/2019/11/sage-plant-herb-1200x628-facebook.jpg", "description": "A popular medicinal and culinary herb found in many Jordanian homes. It grows wild in the mountains and is also cultivated." },
+    { "id": 10, "name": "Quinoa", "type": "cereal", "rarity": "rare", "image": "https://www.picturethisai.com/wiki-image/1080/153902289008984064.jpeg", "description": "Introduced as a potential strategic crop due to its nutritional value and tolerance to saline water and soil, helping diversify Jordan's food sources." }
+  ],
+  "irrigation": [
+    { "id": 1, "name": "Drip Irrigation", "image": "https://tse4.mm.bing.net/th/id/OIP.qvfiPfZg2KEdRpEvEhPhBgHaFr?rs=1&pid=ImgDetMain&o=7&rm=3", "description": "The most efficient method, delivering water directly to the plant's roots. It saves water and reduces weed growth. Widely promoted and used in Jordan, especially in the Jordan Valley for vegetables and fruit trees." },
+    { "id": 2, "name": "Sprinkler Irrigation", "image": "https://th.bing.com/th/id/R.368c5ba65fc903f8cc501275c42e227c?rik=m4TMIqj%2f05wTqg&pid=ImgRaw&r=0", "description": "Water is sprayed over the fields, mimicking rainfall. It is less efficient than drip irrigation due to evaporation losses but is suitable for cereal crops in large, flat areas." },
+    { "id": 3, "name": "Surface (Flood) Irrigation", "image": "https://th.bing.com/th/id/R.c42e3cf5f60778c421ea9103030c9e12?rik=ZOdX%2fXVfEcv0Pg&pid=ImgRaw&r=0&sres=1&sresct=1", "description": "A traditional and the least efficient method, where water flows over the land. It is being phased out in favor of more water-saving technologies due to Jordan's severe water scarcity." }
+  ],
+  "verticalFarming": [
+    { "id": 1, "name": "Amman Hydroponics Initiative", "image": "https://worldarchitecture.org/files/bin/?file=hydrponicshot-2-.jpg", "description": "A project focused on growing leafy greens and herbs in controlled indoor environments using hydroponic systems. It aims to supply fresh produce to urban markets with minimal water usage." },
+    { "id": 2, "name": "Wadi Rum Aquaponics Project", "image": "https://www.wadirumstillness.com/wp-content/uploads/2021/01/0C9392DC-E2C8-4701-8FA5-2C3DB59203CB-1536x1151.jpg", "description": "An innovative system that combines fish farming (aquaculture) with soilless plant cultivation (hydroponics). Fish waste provides nutrients for the plants, and the plants filter the water for the fish." }
+  ],
+  "plantDiseases": [
+    { "id": 1, "name": "Olive Fly (Bactrocera oleae)", "image": "https://tse4.mm.bing.net/th/id/OIP.SftY61QXYs_Ayghf-apZqQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3", "description": "A major pest affecting olive crops. The larvae feed on the fruit, reducing both the quality and quantity of olive oil. Management includes trapping and biological control methods." },
+    { "id": 2, "name": "Tomato Yellow Leaf Curl Virus (TYLCV)", "image": "https://tse3.mm.bing.net/th/id/OIP.rQab5lX23t5qMqz6T10aEwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3", "description": "A devastating viral disease of tomatoes, transmitted by whiteflies. It causes stunting, leaf yellowing, and curling, leading to severe yield loss. Control relies on resistant varieties and pest management." },
+    { "id": 3, "name": "Powdery Mildew", "image": "https://meadowsfarms.com/great-big-greenhouse-gardening-blog/wp-content/uploads/sites/2/2025/06/shutterstock_2465720907.jpg.webp", "description": "A fungal disease affecting a wide range of plants, including grapes and cucumbers. It appears as white powdery spots on leaves and stems, hindering photosynthesis and reducing crop vitality." }
+  ]
+}
